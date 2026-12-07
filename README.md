@@ -1,4 +1,4 @@
-# OpenClaw 安裝教學（Ubuntu 已準備好版本）
+# OpenClaw 安裝教學（WSL 準備好版本）
 
 > **這份文件直接從 OpenClaw／Ollama 安裝開始。**  
 > 不包含 Windows、WSL2 或 Ubuntu 的安裝教學，也省略作業系統環境檢查。  
